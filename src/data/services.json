@@ -1,0 +1,11 @@
+[
+  {
+    "id": "0bc5d7cf-f628-4de9-a1a0-6d90611326ef",
+    "name": "Corte de pelo",
+    "description": "Corte clásico para hombre o mujer",
+    "duration": 30,
+    "price": 6500,
+    "category": "peluqueria",
+    "available": true
+  }
+]

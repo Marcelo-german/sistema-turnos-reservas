@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d654e8f1-ba54-4efd-b1f8-f68ecaca1dde",
+    "clientName": "Marcelo",
+    "clientEmail": "marcelo@mail.com",
+    "date": "2026-12-05",
+    "time": "10:30",
+    "status": "pendiente",
+    "services": [
+      {
+        "service": "0bc5d7cf-f628-4de9-a1a0-6d90611326ef",
+        "quantity": 3
+      }
+    ]
+  }
+]
